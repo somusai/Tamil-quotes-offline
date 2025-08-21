@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#F2F2F7</color>
+    <color name="gridinside">#F2F2F7</color>
+    <color name="gridtop">#6587E8</color>
+    <color name="gridbelow">#6587E8</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="rating_bar">#2E95CE</color>
+    <color name="white_bg">#ffffff</color>
+    <color name="textcolor">#000000</color>
+    <color name="homescreen">#2E95CE</color>
+    <color name="darkgrey">#C8C8C8	</color>
+    <color name="start_color">#29B6F6</color>
+    <color name="end_color">#4FC3F7</color>
+    <color name="blue">#2386F7</color>
+    <color name="bluev">#3355FF</color>
+    <color name="lightgrey">#E6E6E6</color>
+
+    <color name="colorWhite">#ffffff</color>
+    <color name="gridcolor">#3996f7</color>
+    <color name="darker_grayline">#F2F2F7FF</color>
+    <color name="graybottom">#ECECEC</color>
+    <color name="graybottominside">#F2F2F7</color>
+
+    <color name="bluehome">#1478F6</color>
+
+    <color name="listcardba">#EEEEF3</color>
+
+    <color name="addresstex">#555555</color>
+    <color name="bluelabel">#2B8FF7</color>
+
+
+    <color name="bluebut">#007AFF</color>
+    <color name="bnkinf">#575757</color>
+    <color name="nobank">#848484</color>
+    <color name="banklist">#EFEFF0</color>
+    <color name="submit">#01CAFF</color>
+    <color name="greybutton">#808080</color>
+    <color name="yellow">#e1ad01</color>
+</resources>

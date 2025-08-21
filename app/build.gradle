@@ -1,0 +1,64 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdk 32
+    buildToolsVersion '34.0.0'
+
+    defaultConfig {
+        applicationId "com.saapps.tamilmotivationquotes"
+        minSdk 24
+        targetSdk 32
+        versionCode 1
+        versionName "1.0"
+        multiDexEnabled true
+        buildToolsVersion '34.0.0'
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+// In your build.gradle file:
+    dependencies {
+
+// Add this in addition to your other dependencies
+
+       // implementation 'androidx.appcompat:appcompat:1.2.0'
+        implementation 'androidx.appcompat:appcompat:1.3.0-beta01'
+
+
+        implementation fileTree(include: ['*.jar'], dir: 'libs')
+
+
+         //implementation 'androidx.appcompat:appcompat:1.3.0-beta01'
+       // implementation 'androidx.appcompat:appcompat:1.7.0'
+        implementation 'com.google.android.material:material:1.12.0'
+        implementation 'androidx.navigation:navigation-fragment:2.8.9'
+        implementation 'androidx.navigation:navigation-ui:2.8.9'
+        // implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
+        // implementation 'androidx.navigation:navigation-fragment:2.6.0'
+        //implementation 'androidx.navigation:navigation-ui:2.6.0'
+        testImplementation 'junit:junit:4.13.2'
+        androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+        androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
+        implementation 'com.android.support.constraint:constraint-layout:2.0.4'
+
+    }
+}

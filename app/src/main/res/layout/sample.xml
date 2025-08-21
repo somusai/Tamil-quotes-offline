@@ -1,0 +1,1040 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="1"
+    android:background="@color/white_bg"
+    >
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.35"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/cancel"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+
+                    android:layout_gravity="center|left"
+
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.25"
+                android:orientation="vertical">
+
+                <TextView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+
+                    android:gravity="center"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+
+                    android:textColor="@color/textcolor"/>
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.40"
+                android:orientation="vertical">
+
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/blue"/>>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+
+            <LinearLayout
+                android:layout_width="49dp"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:gravity="center"
+                android:orientation="vertical">
+                <!--
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0.5dp"
+
+
+                    android:background="@drawable/user"
+                    />
+-->
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.14"
+                android:orientation="vertical"
+                >
+                <!--
+                                <EditText
+
+                                    android:id="@+id/merchantname"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="30dp"
+                                    android:layout_gravity="center"
+                                    android:hint="@string/merchantname"
+                                    android:background="@drawable/edittextstyle"
+                                    android:paddingLeft="15dp"
+                                    android:layout_marginTop="12dp"
+                                    android:maxLength="32"
+                                    android:textSize="16dp"
+                                    android:inputType="textMultiLine"
+                                    android:focusable="true"
+                                    android:textColorHint="@color/blue"
+
+
+                                    />
+                -->
+
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical"
+                >
+                <EditText
+                    android:id="@+id/countrycode"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:gravity="center"
+                    android:layout_marginTop="12dp"
+                     android:layout_marginLeft="2dp"
+                    android:layout_marginRight="2dp"
+                    android:focusable="false"
+                    android:text="+1"
+                    android:textSize="12dp"
+                    android:textColor="@color/textcolor"
+
+
+                    />
+                <!-- <ImageView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:layout_marginTop="0.5dp"
+
+
+                     android:background="@drawable/user"
+                     />-->
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.14"
+                android:orientation="vertical"
+                >
+
+
+                <EditText
+                    android:id="@+id/username_et"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_gravity="center"
+
+                     android:paddingLeft="15dp"
+                    android:layout_marginTop="12dp"
+                    android:inputType="number"
+                    android:textSize="16dp"
+                    android:maxLength="10"
+                    android:focusable="true"
+                    android:textColorHint="@color/bluehome"
+
+
+                    />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageView
+
+
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_gravity="center"
+
+                    android:layout_marginTop="1dp"
+
+                    />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.14"
+                android:orientation="vertical"
+                >
+
+                <!-- <EditText
+                     android:id="@+id/pass_et"
+                     android:layout_width="match_parent"
+                     android:layout_height="30dp"
+                     android:layout_gravity="center"
+                     android:layout_marginTop="5dp"
+                     android:background="@drawable/edittextstyle"
+                     android:hint="Password"
+                     android:paddingLeft="12dp"
+                     android:password="true"
+                     android:singleLine="true"
+                     android:textSize="16dp"/>-->
+
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:weightSum="1" >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.5"
+                        android:orientation="vertical">
+
+
+                        <EditText
+                            android:id="@+id/pass_et"
+                            android:layout_width="match_parent"
+                            android:layout_height="30dp"
+                            android:layout_gravity="center"
+
+
+                            android:paddingLeft="12dp"
+                            android:password="true"
+                            android:singleLine="true"
+                            android:textSize="16dp"
+                            android:focusable="true"
+                            android:textColorHint="@color/bluehome"
+
+
+
+
+                            />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.5"
+                        android:orientation="vertical">
+                        <TextView
+                            android:id="@+id/forgot_bt"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+
+
+                            android:textSize="14dp"
+
+                            android:paddingLeft="75dp"
+                            android:layout_marginTop="10dp"
+                            android:textColor="#000000"
+                            />
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical"
+                android:gravity="center"></LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.14"
+                android:orientation="vertical"
+                >  <!--<TextView
+                android:id="@+id/forgot_bt"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Forgot Password ?"
+
+                android:textSize="18dp"
+
+                android:paddingLeft="100dp"
+                android:textColor="#000000"
+                />-->
+
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:weightSum="1" >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.6"
+                        android:orientation="vertical">
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:weightSum="1" >
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.4"
+                                android:orientation="vertical">
+
+                                <TextView
+
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+
+
+                                    android:textSize="11dp"
+
+                                    android:gravity="center"
+                                    android:textColor="@color/textcolor"
+                                     />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.6"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/termsconditions"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+
+
+                                    android:textColor="@color/rating_bar"
+                                    android:gravity="center"
+                                    android:textSize="11dp"
+
+                                    />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.4"
+                        android:orientation="vertical">
+                        <TextView
+                            android:id="@+id/privacy"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+
+
+                            android:textSize="11dp"
+
+                            android:textColor="@color/rating_bar"/>
+                        <!--
+                                                    <LinearLayout
+                                                        android:layout_width="fill_parent"
+                                                        android:layout_height="match_parent"
+                                                        android:orientation="horizontal"
+                                                        android:weightSum="1" >
+                                                        <LinearLayout
+                                                            android:layout_width="match_parent"
+                                                            android:layout_height="fill_parent"
+                                                            android:layout_weight="0.7"
+                                                            android:orientation="vertical">
+                                                            <LinearLayout
+                                                                android:layout_width="fill_parent"
+                                                                android:layout_height="match_parent"
+                                                                android:orientation="vertical"
+                                                                android:weightSum="1" >
+                                                                <LinearLayout
+                                                                    android:layout_width="match_parent"
+                                                                    android:layout_height="fill_parent"
+                                                                    android:layout_weight="0.5"
+                                                                    android:orientation="vertical">
+                                                                    <TextView
+                                                                        android:id="@+id/privacy"
+                                                                        android:layout_width="match_parent"
+                                                                        android:layout_height="match_parent"
+                                                                        android:text="@string/privacypolicy"
+
+                                                                        android:textSize="10dp"
+                                                                        android:gravity="center"
+                                                                        android:textColor="@color/rating_bar"/>
+                                                                   &lt;!&ndash; <TextView
+
+                                                                        android:layout_width="match_parent"
+                                                                        android:layout_height="match_parent"
+                                                                        android:text="By Logging in."
+                                                                        android:textAlignment="center"
+                                                                        android:textSize="10dp"
+
+
+                                                                        android:textColor="@color/textcolor"/>&ndash;&gt;
+                                                                </LinearLayout>
+                                                                <LinearLayout
+                                                                    android:layout_width="match_parent"
+                                                                    android:layout_height="fill_parent"
+                                                                    android:layout_weight="0.5"
+                                                                    android:orientation="vertical">
+                                                                    &lt;!&ndash;<TextView
+                                                                        android:id="@+id/privacy"
+                                                                        android:layout_width="match_parent"
+                                                                        android:layout_height="match_parent"
+                                                                        android:text="@string/privacypolicy"
+
+                                                                        android:textSize="10dp"
+                                                                        android:gravity="center"
+                                                                        android:textColor="@color/rating_bar"/>&ndash;&gt;
+                                                                </LinearLayout>
+                                                                </LinearLayout>
+                                                        </LinearLayout>
+
+                                                        <LinearLayout
+                                                            android:layout_width="match_parent"
+                                                            android:layout_height="fill_parent"
+                                                            android:layout_weight="0.3"
+                                                            android:orientation="vertical">
+                                                            <LinearLayout
+                                                                android:layout_width="fill_parent"
+                                                                android:layout_height="match_parent"
+                                                                android:orientation="vertical"
+                                                                android:weightSum="1" >
+                                                                <LinearLayout
+                                                                    android:layout_width="match_parent"
+                                                                    android:layout_height="fill_parent"
+                                                                    android:layout_weight="0.5"
+                                                                    android:orientation="vertical">
+                                                                    <LinearLayout
+                                                                        android:layout_width="fill_parent"
+                                                                        android:layout_height="match_parent"
+                                                                        android:orientation="horizontal"
+                                                                        android:weightSum="1" >
+                                                                        <LinearLayout
+                                                                            android:layout_width="match_parent"
+                                                                            android:layout_height="fill_parent"
+                                                                            android:layout_weight="0.6"
+                                                                            android:orientation="vertical"
+                                                                            >
+
+                                                                            &lt;!&ndash;<TextView
+
+                                                                                android:layout_width="match_parent"
+                                                                                android:layout_height="match_parent"
+                                                                                android:text="you agree to our"
+
+                                                                                android:textColor="@color/textcolor"
+
+                                                                                android:textSize="10dp" />&ndash;&gt;
+                                                                        </LinearLayout>
+
+                                                                        <LinearLayout
+                                                                            android:layout_width="match_parent"
+                                                                            android:layout_height="fill_parent"
+                                                                            android:layout_weight="0.4"
+                                                                            android:orientation="vertical"
+                                                                            >
+
+
+                                                                            &lt;!&ndash;<TextView
+                                                                                android:id="@+id/termsconditions"
+                                                                                android:layout_width="match_parent"
+                                                                                android:layout_height="match_parent"
+                                                                                android:text="@string/termsconditions"
+
+                                                                                android:textSize="10dp"
+
+                                                                                android:textColor="@color/rating_bar"/>&ndash;&gt;
+                                                                           &lt;!&ndash; <TextView
+
+                                                                                android:layout_width="match_parent"
+                                                                                android:layout_height="match_parent"
+                                                                                android:text="@string/termsconditions"
+
+                                                                                android:textSize="12dp"
+                                                                                android:gravity="center"
+                                                                                android:textColor="@color/rating_bar"/>&ndash;&gt;
+                                                                        </LinearLayout>
+                                                                    </LinearLayout>
+                                                                    </LinearLayout>
+                                                                <LinearLayout
+                                                                    android:layout_width="match_parent"
+                                                                    android:layout_height="fill_parent"
+                                                                    android:layout_weight="0.5"
+                                                                    android:orientation="vertical">
+                                                                </LinearLayout>
+                                                            </LinearLayout>
+                                                        </LinearLayout>
+                                                    </LinearLayout>
+                        -->
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical"
+                android:gravity="center">
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.14"
+                android:orientation="vertical"
+                >
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="1" >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.2"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:weightSum="1" >
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.43"
+                                android:orientation="vertical">
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.14"
+                                android:orientation="vertical"
+                                >
+                                <LinearLayout
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="match_parent"
+                                    android:orientation="vertical"
+                                    android:weightSum="1" >
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.43"
+                                        android:orientation="vertical">
+                                    </LinearLayout>
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.14"
+                                        android:orientation="vertical"
+                                        >
+                                        <Button
+                                            android:id="@+id/activate_btn"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="match_parent"
+
+                                            android:textColor="@android:color/white"
+                                            android:textSize="14dp"
+                                            android:textStyle="bold"
+                                            android:gravity="center"
+                                            android:textAlignment="center"
+                                             android:backgroundTint="@color/bluehome"                                            android:visibility="visible"
+
+                                            />
+
+
+                                    </LinearLayout>
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.43"
+                                        android:orientation="vertical">
+                                    </LinearLayout>
+                                </LinearLayout>
+
+
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.43"
+                                android:orientation="vertical">
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.8"
+                        android:orientation="vertical"
+                        >
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.14"
+                android:orientation="vertical"
+                >
+
+                <ProgressBar
+                    android:id="@+id/progressBarloading"
+                    style="?android:attr/progressBarStyleLarge"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerHorizontal="true"
+                    android:layout_gravity="center"
+
+                      />
+                <!--<ProgressBar
+                    android:id="@+id/progressBar1"
+                    style="?android:attr/progressBarStyleLarge"
+                    android:layout_gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    />-->
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.43"
+                android:orientation="vertical">
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical"></LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1" >
+
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="1.0" >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.25"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="1" >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.43"
+                        android:orientation="vertical">
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.14"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:weightSum="1" >
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.5"
+                                android:orientation="vertical">
+
+
+                                <LinearLayout
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="match_parent"
+                                    android:orientation="horizontal"
+                                    android:weightSum="1" >
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.43"
+                                        android:orientation="vertical">
+
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_weight="0.14"
+                                        android:orientation="vertical">
+
+
+                                        <LinearLayout
+                                            android:layout_width="fill_parent"
+                                            android:layout_height="match_parent"
+                                            android:orientation="vertical"
+                                            android:weightSum="1" >
+
+
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="fill_parent"
+                                                android:layout_weight="0.43"
+                                                android:orientation="vertical">
+
+                                            </LinearLayout>
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:layout_weight="0.14"
+                                                android:orientation="vertical">
+                                                <ImageView
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    />
+
+                                            </LinearLayout>
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="fill_parent"
+                                                android:layout_weight="0.43"
+                                                android:orientation="vertical">
+                                            </LinearLayout>
+
+
+
+                                        </LinearLayout>
+
+                                        <!-- <ImageView
+                                             android:layout_width="wrap_content"
+                                             android:layout_height="wrap_content"
+                                             android:background="@drawable/pcidssvalidated"/>-->
+
+
+
+
+
+                                    </LinearLayout>
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.43"
+                                        android:orientation="vertical">
+                                    </LinearLayout>
+                                </LinearLayout>
+
+
+
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="fill_parent"
+                                android:layout_weight="0.5"
+                                android:orientation="vertical">
+
+
+                                <LinearLayout
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="match_parent"
+                                    android:orientation="horizontal"
+                                    android:weightSum="1" >
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.43"
+                                        android:orientation="vertical">
+
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_weight="0.14"
+                                        android:orientation="vertical">
+
+                                        <LinearLayout
+                                            android:layout_width="fill_parent"
+                                            android:layout_height="match_parent"
+                                            android:orientation="vertical"
+                                            android:weightSum="1" >
+
+
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="fill_parent"
+                                                android:layout_weight="0.43"
+                                                android:orientation="vertical">
+
+                                            </LinearLayout>
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:layout_weight="0.14"
+                                                android:orientation="vertical">
+                                                <ImageView
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    />
+
+                                            </LinearLayout>
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="fill_parent"
+                                                android:layout_weight="0.43"
+                                                android:orientation="vertical">
+                                            </LinearLayout>
+
+
+
+                                        </LinearLayout>
+
+                                        <!-- <ImageView
+                                             android:layout_width="wrap_content"
+                                             android:layout_height="wrap_content"
+                                             android:background="@drawable/pcidssvalidated"/>-->
+
+                                    </LinearLayout>
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="fill_parent"
+                                        android:layout_weight="0.43"
+                                        android:orientation="vertical">
+                                    </LinearLayout>
+                                </LinearLayout>
+
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+
+
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_weight="0.43"
+                        android:orientation="vertical">
+                    </LinearLayout>
+                </LinearLayout>
+
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="fill_parent"
+                android:layout_weight="0.75"
+                android:orientation="vertical">
+
+                <TextView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+
+                    android:gravity="center|left"
+
+
+                    />
+
+            </LinearLayout>
+
+
+
+
+
+
+
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+

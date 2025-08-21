@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.saapps.tamilmotivationquotes">
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:screenOrientation="portrait"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
+    <application
+
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Tamilmotivationquotes"
+        android:largeHeap="true"
+        android:usesCleartextTraffic="true"
+        android:enableOnBackInvokedCallback="true"
+
+
+        >
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Tamilmotivationquotes.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".Homescreen" android:screenOrientation="portrait"></activity>
+
+        <activity android:name=".Inspirationstatus"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name=".Motivationstatus"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name=".Positivequotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name=".Lifequotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name=".Attitude"
+            android:screenOrientation="portrait"></activity>
+
+        <activity android:name=".Businessquotes"
+            android:screenOrientation="portrait"></activity>
+
+        <activity android:name=".Shortquotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name=".Successquotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name=".PowerfulQuotes"
+            android:screenOrientation="portrait"></activity>
+
+
+    </application>
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
